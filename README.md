@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I’m JJ
 
-<!--
-**jj-thomps1gen/jj-thomps1gen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year Electronics and Communication Engineering student at KLE Technological University, and a member of **aeroKLE**, a student club that designs and builds drones for competitions.
 
-Here are some ideas to get you started:
+## What I’m working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Drone autonomy with ROS 2, Gazebo and PX4
+- Embedded experiments with the ESP32
+- Getting better at Linux on Debian
+
+## Projects
+
+| Project | About | Status |
+|Emotion Bot https://github.com/S-Div-OddSem-2026-27/Repo-8/wiki |A bot that reacts to external pressure |Completed |
+| [drone-snake-sim] | Simulated drone flying a snake pattern in a restricted area | In progress |
+
+## Find me
+- Email: jjthomps1gen@gmail.com
+- Instagram: jayeshjadhav375
